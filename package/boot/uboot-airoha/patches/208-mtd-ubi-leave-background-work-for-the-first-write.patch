@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] mtd: ubi: leave background work for the first write
 
 U-Boot has no background thread, so it runs UBI's pending work the

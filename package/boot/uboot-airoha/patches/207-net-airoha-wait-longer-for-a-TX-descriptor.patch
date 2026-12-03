@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] net: airoha: wait longer for a TX descriptor to complete
 
 airoha_eth_send() hands the descriptor to the QDMA by moving the CPU

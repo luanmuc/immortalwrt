@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] arm: airoha: an7581: probe the real DRAM size
 
 dram_init() took the size straight from the device tree, so U-Boot reported

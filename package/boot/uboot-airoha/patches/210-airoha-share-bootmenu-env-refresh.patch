@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] arm: airoha: share the boot menu environment refresh
 
 A new FIP ships a new default environment, but the saved one shadows it

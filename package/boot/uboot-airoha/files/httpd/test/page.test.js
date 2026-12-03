@@ -2464,7 +2464,7 @@ function setoff(w, v) { const e = $(w, '#p4 input[name=stockoff]'); e.value = v;
       .filter(a => a.textContent === 'Loong');
     ok('三处作者名都是链接', who.length === 3, who.length);
     ok('指向作者的 GitHub 主页',
-       who.every(a => a.getAttribute('href') === 'https://github.com/Loong1996'),
+       who.every(a => a.getAttribute('href') === 'https://github.com/luanmuc'),
        who.map(a => a.getAttribute('href')).join('|'));
     ok('新标签页打开且带 noopener',
        who.every(a => a.target === '_blank' && /noopener/.test(a.rel)));

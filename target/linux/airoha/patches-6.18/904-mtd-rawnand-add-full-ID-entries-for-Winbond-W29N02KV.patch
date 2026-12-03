@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] mtd: rawnand: add full-ID entries for Winbond W29N02KV
 
 The W29N02KV is not ONFI, and its 4th ID byte (0x95) decodes to a 64-byte

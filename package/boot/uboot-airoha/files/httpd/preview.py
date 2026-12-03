@@ -35,13 +35,13 @@ from jsmin import minify
 
 MACROS = {
     "WEB_VERSION": "1.2.0",
-    "AUTHOR": "Loong",
-    "AUTHOR_HOST": "github.com/Loong1996",
-    "AUTHOR_URL": "https://github.com/Loong1996",
-    "PROJECT_URL": "https://github.com/Loong1996/ImmortalWrt-Airoha",
-    "PROJECT_HOST": "github.com/Loong1996/ImmortalWrt-Airoha",
-    "PORTAL_URL": "https://loong1996.github.io/ImmortalWrt-Airoha/",
-    "PORTAL_HOST": "loong1996.github.io/ImmortalWrt-Airoha",
+    "AUTHOR": "ImmortalWrt-Airoha",
+    "AUTHOR_HOST": "github.com/luanmuc",
+    "AUTHOR_URL": "https://github.com/luanmuc",
+    "PROJECT_URL": "https://github.com/luanmuc/ImmortalWrt-Airoha",
+    "PROJECT_HOST": "github.com/luanmuc/ImmortalWrt-Airoha",
+    "PORTAL_URL": "https://luanmuc.github.io/ImmortalWrt-Airoha/",
+    "PORTAL_HOST": "luanmuc.github.io/ImmortalWrt-Airoha",
 }
 
 # s = reserved_pebs * leb_size；u = used_bytes，dynamic 卷恒等于 s，
@@ -194,7 +194,7 @@ Out:   serial
 Err:   serial
 Net:   eth0: airoha-gdm1
 httpd: bouncing link on 1 port(s) so the PC asks for an address again
-Airoha Web U-Boot %s by Loong
+Airoha Web U-Boot %s by ImmortalWrt-Airoha
 Using airoha-gdm1 device, MAC 90:03:2e:12:34:56
 Listening for HTTP on 192.168.1.1 port 80
 Handing out DHCP leases from 192.168.1.1

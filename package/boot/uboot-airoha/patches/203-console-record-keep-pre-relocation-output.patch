@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] console: carry the pre-relocation record over to the relocated buffer
 
 With CONSOLE_RECORD_INIT_F the console is recorded from before relocation,

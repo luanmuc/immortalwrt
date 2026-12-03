@@ -1,5 +1,5 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Date: Thu, 24 Sep 2026 01:36:19 +0800
 Subject: [PATCH] plat: ecnt: bl2: load the FIP from UBI without raw pre-load
  on parallel NAND

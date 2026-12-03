@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] mtd: ubi: one line for ECC failures, not one per try
 
 Parallel NAND written with another ECC layout fails every page, and UBI

@@ -1,5 +1,5 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Date: Thu, 24 Sep 2026 09:30:00 +0800
 Subject: [PATCH] plat: ecnt: bl2: room for a larger BL33 on parallel NAND
 

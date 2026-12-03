@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] net: add the web recovery server (Airoha Web U-Boot)
 
 The board's documented recovery path is TFTP plus the bootmenu: it needs a

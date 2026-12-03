@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] arm: airoha: an7583: probe the real DRAM size
 
 Same problem and same fix as 206 does for an7581: dram_init() took the size

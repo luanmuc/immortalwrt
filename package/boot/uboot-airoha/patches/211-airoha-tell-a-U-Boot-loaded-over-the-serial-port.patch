@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] arm: airoha: tell a U-Boot loaded over the serial port
 
 A U-Boot loaded into RAM over XMODEM -- to look at a board, back it up or

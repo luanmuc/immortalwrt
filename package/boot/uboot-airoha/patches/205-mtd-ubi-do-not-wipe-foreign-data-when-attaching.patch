@@ -1,4 +1,4 @@
-From: Loong <1031313955@qq.com>
+From: luanmuc <luanmuc@users.noreply.github.com>
 Subject: [PATCH] mtd: ubi: do not wipe foreign data when attaching
 
 A PEB with neither an EC nor a VID header, and not erased, goes on the
