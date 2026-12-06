@@ -38,6 +38,23 @@
 			no-map;
 			reg = <0x0 0x89000000 0x0 0x1000000>;
 		};
+
+		/*
+		 * 1 MiB at the top of the minimum 512 MiB DRAM.  Keep this out of
+		 * the kernel/rootfs allocator so an oops or panic can leave a
+		 * console/panic record across reboot.  It is below the 0xa0000000
+		 * end of the 512 MiB memory node and inside every larger DRAM
+		 * configuration as well.
+		 */
+		ramoops: ramoops@9fe00000 {
+			compatible = "ramoops";
+			no-map;
+			reg = <0x0 0x9fe00000 0x0 0x100000>;
+			record-size = <0x20000>;
+			console-size = <0x60000>;
+			pmsg-size = <0x20000>;
+			ecc-size = <16>;
+		};
 	};
 
 	psci {
